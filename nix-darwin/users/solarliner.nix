@@ -50,6 +50,7 @@ in {
       "bitwig-studio"
       "blender"
       "cardinal"
+      "fl-studio"
       "godot-mono"
       "insta360-studio"
       # "kartaverse/reactor/reactor"
@@ -60,7 +61,6 @@ in {
       "reaper"
       "utm"
       "vcv-rack"
-      # "fl-studio" # Disabled on homebrew
     ];
   };
   system.defaults.dock.persistent-apps = [
