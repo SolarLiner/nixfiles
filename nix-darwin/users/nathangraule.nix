@@ -29,6 +29,7 @@ in {
       "bitwarden"
       "bitwig-studio"
       "claude-code"
+      "magpie"
       "multipass"
       "obsidian"
     ];
